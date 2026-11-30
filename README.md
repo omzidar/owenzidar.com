@@ -52,6 +52,8 @@ Nov 19 (fourth pass): Videos page: added Rational Reminder #428 so Interviews is
 
 Nov 19 (fifth pass): Videos page: Rational Reminder removed; Odd Lots moved from the full-width lead to the last Interviews tile, so Interviews is six equal tiles (Bloomberg TV, CNN, Fox One Nation, Fox 5 DC, Wall Street Week, Odd Lots). A Nov 2 Good Day New York segment could not be found online.
 
+Nov 30: CV replaced with the December 2026 version. Book page award line now reads "Named a book of the year by The New Yorker and The Economist" (from the CV). The edit was made by hand in both `src/book.html` and `book.html`, with no rebuild. CV items left off the site on purpose (lean lists): the retitled Kuziemko paper "Hidden Americans" and the other working papers without public drafts.
+
 ## Open items
 
 - [ ] JEP 2024 is 38(3): 61-88 per Crossref; the CV says 1-30 and "lead article". The site uses 61-88.
