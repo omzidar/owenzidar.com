@@ -241,3 +241,6 @@ blockquote em { font-style: normal; }
 .talks .date { display: inline-block; min-width: 64px; }
 .talks .date::after { content: ""; }
 .talks li { display: grid; grid-template-columns: 70px 1fr; gap: 0 10px; }
+.book-award { border-left: 3px solid var(--link); padding: 6px 0 6px 16px; margin: 20px 0; }
+.ba-label { display: block; font-family: var(--head); font-weight: 600; font-size: 15px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--link); }
+.ba-title { display: block; font-size: 21px; font-weight: 600; color: var(--ink); margin-top: 2px; }
