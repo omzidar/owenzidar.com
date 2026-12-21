@@ -43,9 +43,11 @@ OLD_PATHS = {
     "discussions": "commentary.html",
     "other-writing": "commentary.html",
     "press": "press.html",
-    "research-assistants": "index.html",
-    "ra": "index.html",
-    "zidar": "index.html",
+    # Home is "" (the bare domain), never index.html: Google treats /index.html
+    # as a duplicate of / and reports it in Search Console.
+    "research-assistants": "",
+    "ra": "",
+    "zidar": "",
 }
 
 TEMPLATE = """<!doctype html>
@@ -77,7 +79,7 @@ TEMPLATE = """<!doctype html>
 </head>
 <body>
 <header class="site-header">
-  <a class="brand" href="index.html"><div class="brand-name">Owen Zidar</div></a>
+  <a class="brand" href="./"><div class="brand-name">Owen Zidar</div></a>
   <nav class="site-nav" aria-label="Main">
     <ul>
 {nav}
@@ -117,7 +119,7 @@ def render(slug, raw, current_slug, base=""):
     body = META.sub("", raw).strip("\n")
     cur = ' aria-current="page"'
     nav = "\n".join(
-        f'      <li><a href="{s}.html"{cur if s == current_slug else ""}>{l}</a></li>'
+        f'      <li><a href="{"./" if s == "index" else s + ".html"}"{cur if s == current_slug else ""}>{l}</a></li>'
         for s, l in NAV
     )
     label = dict(NAV).get(slug, "")
